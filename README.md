@@ -1,7 +1,3 @@
-Below is a **clean, professional `README.md`** that matches your **submission.md requirements** and accurately documents **your SQL project and queries**. You can copy-paste this directly into your repository.
-
----
-
 # 🚗 Vehicle Rental Management System (SQL Project)
 
 ## 📌 Project Overview
@@ -150,4 +146,5 @@ HAVING COUNT(vehicle_id) > 2;
 ```
 
 ---
+
 
